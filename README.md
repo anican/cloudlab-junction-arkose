@@ -1,2 +1,8 @@
 # cloudlab-junction-arkose
-Profile for running junction-arkose on Cloudlab
+This CloudLab profile bootstraps a node with Junction + Caladan.
+
+## Usage
+- Instantiate the profile in CloudLab
+- SSH with agent forwarding:
+  ssh -A user@cloudlab-node
+- Logs: /local/logs/junction-bootstrap.log
